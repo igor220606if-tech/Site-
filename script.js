@@ -7,7 +7,10 @@ const back = document.querySelector('#back');
 let step = 1, time = '10:00';
 document.querySelector('#date').min = new Date().toISOString().slice(0, 10);
 document.querySelectorAll('.choice').forEach(el => el.addEventListener('click', () => {
-  document.querySelectorAll('.choice').forEach(x => x.classList.remove('selected')); el.classList.add('selected');
+  document.querySelectorAll('.choice').forEach(x => x.classList.remove('selected'));
+  el.classList.add('selected');
+  step = 2;
+  render();
 }));
 document.querySelectorAll('.time').forEach(el => el.addEventListener('click', () => {
   document.querySelectorAll('.time').forEach(x => x.classList.remove('selected')); el.classList.add('selected'); time = el.textContent;
