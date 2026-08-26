@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpeakUp — запись на английский</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <a class="logo" href="#">speak<span>up</span></a>
+        <p class="eyebrow">Английский, который звучит уверенно</p>
+        <h1>Начните говорить<br /><em>без стеснения.</em></h1>
+        <p class="hero-text">Запишитесь на пробное занятие с преподавателем. Узнаем ваш уровень и составим понятный план.</p>
+        <div class="stats">
+          <div><b>12 000+</b><span>учеников говорят</span></div>
+          <div><b>4.9 / 5</b><span>оценка занятий</span></div>
+        </div>
+        <div class="bubble bubble-one">hello!</div><div class="bubble bubble-two">let's talk</div>
+      </section>
+
+      <section class="booking" aria-label="Форма записи">
+        <div class="booking-top"><div><p class="step">ШАГ <span id="stepNumber">1</span> ИЗ 3</p><h2 id="formTitle">Выберите формат</h2></div><div class="progress"><i></i><i></i><i></i></div></div>
+        <form id="bookingForm">
+          <div class="form-step active" data-step="1">
+            <p class="hint">Как вам комфортнее заниматься?</p>
+            <div class="options" id="formatOptions">
+              <label class="choice selected"><input type="radio" name="format" value="Индивидуально" checked /><span class="icon">◎</span><span><b>Индивидуально</b><small>Только вы и преподаватель</small></span></label>
+              <label class="choice"><input type="radio" name="format" value="В мини-группе" /><span class="icon">◌</span><span><b>В мини-группе</b><small>До 4 человек вашего уровня</small></span></label>
+            </div>
+          </div>
+          <div class="form-step" data-step="2">
+            <p class="hint">Выберите удобные дату и время</p>
+            <label class="field-label">Дата<input required type="date" id="date" /></label>
+            <div class="time-grid" id="timeOptions">
+              <button type="button" class="time selected">10:00</button><button type="button" class="time">13:00</button><button type="button" class="time">16:00</button><button type="button" class="time">19:00</button>
+            </div>
+          </div>
+          <div class="form-step" data-step="3">
+            <p class="hint">Оставьте контакты — пришлём напоминание</p>
+            <label class="field-label">Ваше имя<input required id="name" type="text" placeholder="Например, Анна" /></label>
+            <label class="field-label">Телефон<input required id="phone" type="tel" placeholder="+7 999 000-00-00" /></label>
+            <label class="consent"><input required type="checkbox" /> <span>Согласен(-на) на обработку персональных данных</span></label>
+          </div>
+          <div class="actions"><button class="back" type="button" id="back">← Назад</button><button class="next" type="submit" id="next">Продолжить <span>→</span></button></div>
+        </form>
+        <div class="success" id="success" hidden><div class="success-mark">✓</div><p class="eyebrow">Всё готово</p><h2>Вы записаны!</h2><p id="successText"></p><button class="next" type="button" id="restart">Записаться ещё раз</button></div>
+        <p class="secure">⌁ Ваши данные надёжно защищены</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
