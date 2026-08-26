@@ -8,6 +8,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <style>
+      .details{grid-column:1/-1;padding:112px clamp(36px,9vw,135px);background:#fffdf7}.section-heading{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:54px}.section-heading h2{font:700 clamp(38px,4vw,59px)/1.04 "Playfair Display";letter-spacing:-2px;margin:13px 0 0}.section-heading h2 em{color:#e36f55}.section-heading>p{color:#6d746d;line-height:1.65;max-width:360px;margin:0}.rooms-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px}.room{position:relative;height:410px;overflow:hidden;border-radius:4px;color:white}.room-main{height:500px}.room img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.room:hover img{transform:scale(1.04)}.room:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 38%,rgba(16,29,22,.75))}.room div{position:absolute;z-index:1;bottom:24px;left:25px;right:20px}.room span{font-size:12px;color:#c8ed75;font-weight:bold}.room h3{font:700 25px "Playfair Display";margin:9px 0 6px}.room p{font-size:13px;line-height:1.45;margin:0;opacity:.9}.benefits{display:grid;grid-template-columns:repeat(3,1fr);margin-top:95px;border-top:1px solid #deded6;border-bottom:1px solid #deded6}.benefits div{padding:27px 38px 31px 0}.benefits div+div{padding-left:38px;border-left:1px solid #deded6}.benefits b{font-size:12px;color:#e36f55}.benefits h3{font:700 21px "Playfair Display";margin:15px 0 8px}.benefits p{font-size:13px;line-height:1.55;color:#6d746d;max-width:250px;margin:0}footer{grid-column:1/-1;background:#285f49;color:#fff;padding:38px clamp(36px,9vw,135px);display:flex;align-items:center;gap:35px}footer .logo{color:#fff}footer p{font-size:13px;opacity:.75;margin:0;flex:1}footer>a:last-child{color:#c8ed75;font-size:14px;text-decoration:none;font-weight:600}@media(max-width:760px){.details{padding:76px 28px}.section-heading{display:block}.section-heading>p{margin-top:25px}.rooms-grid{grid-template-columns:1fr;gap:14px}.room,.room-main{height:330px}.benefits{grid-template-columns:1fr;margin-top:60px}.benefits div,.benefits div+div{padding:23px 0;border-left:0}.benefits div+div{border-top:1px solid #deded6}footer{padding:30px;gap:12px;flex-wrap:wrap}footer p{width:100%;flex-basis:100%;order:3}}
+    </style>
   </head>
   <body>
     <main class="page">
@@ -51,6 +54,16 @@
         <div class="success" id="success" hidden><div class="success-mark">✓</div><p class="eyebrow">Всё готово</p><h2>Вы записаны!</h2><p id="successText"></p><button class="next" type="button" id="restart">Записаться ещё раз</button></div>
         <p class="secure">⌁ Ваши данные надёжно защищены</p>
       </section>
+      <section class="details" id="about">
+        <div class="section-heading"><div><p class="eyebrow">НАША ШКОЛА</p><h2>Учиться приятно,<br /><em>говорить — ещё приятнее.</em></h2></div><p>Мы создали пространство, где английский становится частью вашей жизни: живые разговоры, новые знакомства и поддержка преподавателя.</p></div>
+        <div class="rooms-grid">
+          <article class="room room-main"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1400&q=85" alt="Светлый зал для занятий английским" /><div><span>01</span><h3>Светлые аудитории</h3><p>Небольшие группы и всё для комфортного диалога.</p></div></article>
+          <article class="room"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Современный учебный зал" /><div><span>02</span><h3>Зоны для практики</h3><p>Общайтесь после урока за чашкой кофе.</p></div></article>
+          <article class="room"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=85" alt="Уютное пространство школы" /><div><span>03</span><h3>Новая школа</h3><p>В центре города, рядом с метро.</p></div></article>
+        </div>
+        <div class="benefits"><div><b>01</b><h3>Разговорная практика</h3><p>Говорите с первого занятия — без долгой теории.</p></div><div><b>02</b><h3>Гибкий график</h3><p>Утром, днём или вечером — выберите своё время.</p></div><div><b>03</b><h3>Понятный результат</h3><p>Отслеживаем прогресс и корректируем программу.</p></div></div>
+      </section>
+      <footer><a class="logo" href="#">speak<span>up</span></a><p>Ваш английский начинается сегодня.</p><a href="#bookingForm">Записаться на урок ↑</a></footer>
     </main>
     <script src="script.js"></script>
   </body>
